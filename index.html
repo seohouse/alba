@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>알바 자동 출근</title>
+</head>
+<body onload="setTimeout(function(){ document.getElementById('autoForm').submit(); }, 1500);" style="text-align: center; padding-top: 50px; font-family: sans-serif; background-color: #f8fafc;">
+    
+    <h2>🚀 출근 확인 중...</h2>
+    <p>1.5초 뒤 자동으로 넘어갑니다.</p>
+    <p style="font-size: 13px; color: gray;">(바탕화면에 추가하려면 지금 브라우저 메뉴를 누르세요!)</p>
+
+    <form id="autoForm" action="https://n-flow.kr/alba_checkin" method="POST">
+        <input type="hidden" name="name" value="윤현정">
+        <input type="hidden" name="jumin_num" value="810908">
+        <input type="hidden" name="verify" value="">
+    </form>
+</body>
+</html>
